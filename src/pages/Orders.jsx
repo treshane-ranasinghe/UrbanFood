@@ -35,7 +35,7 @@ const Orders = () => {
   );
 
   return (
-    <div className="orders-container">
+    <div className="orders-box">
       <h2>Order Management</h2>
 
       <div className="search-box">

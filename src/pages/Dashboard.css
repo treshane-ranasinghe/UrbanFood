@@ -47,13 +47,11 @@ html, body {
 .dashboard-header h2 {
   font-size: 2rem;
   margin-bottom: 0.5rem;
-  color: black;
-  font-weight: 500;
+  color: whitesmoke;
+  font-weight: 1200;
   margin-left: -300px;
   margin-top: -10px;
-  font-weight: 600;
-  text-decoration: underline;
-;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
 }
 
 

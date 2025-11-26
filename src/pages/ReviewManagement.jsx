@@ -26,7 +26,7 @@ const ReviewManagement = () => {
   );
 
   return (
-    <div className="deliveries-container">
+    <div className="reviews-box">
       <h2>Customer Reviews</h2>
 
       <div className="search-box">

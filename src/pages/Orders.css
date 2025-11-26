@@ -1,11 +1,11 @@
-.orders-container {
-  max-width: 1200px;
-  margin: 40px auto;
-  padding: 460px;
-  background: #ffffff;
-  border-radius: 20px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+.orders-box {
+    max-width: 1200px;
+    margin: 40px 100px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
   
   .orders-container h2 {

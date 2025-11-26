@@ -44,7 +44,7 @@ const Deliveries = () => {
   
 
   return (
-    <div className="deliveries-container">
+    <div className="deliveries-box">
       <h2>Delivery Management</h2>
 
       <div className="search-box">

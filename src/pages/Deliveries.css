@@ -1,7 +1,7 @@
-.deliveries-container {
+.deliveries-box {
   max-width: 1200px;
   margin: 40px auto;
-  padding: 460px;
+  padding: 20px;
   background: #ffffff;
   border-radius: 20px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
@@ -11,7 +11,7 @@
 .deliveries-container h2 {
   text-align: center;
   
-  margin-top: -350px;
+  margin-top: 100px;
   color: #333;
 }
 
