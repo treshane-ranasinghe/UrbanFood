@@ -1,17 +1,17 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import { Login } from './pages/Login';
-import { Dashboard } from './pages/Dashboard';
-import Products from './pages/Products';
-import Suppliers from './pages/Suppliers';
-import Orders from './pages/Orders';
-import Payments from './pages/Payments';
-import Deliveries from './pages/Deliveries';
-import Customer from './pages/Customer';
-import AdminManagement from './pages/AdminManagement';
-import ReviewManagement from './pages/ReviewManagement';
-import SalesReportGenerator from './pages/SalesReportGenerator';
-import SidebarLayout from './pages/SidebarLayout';
+import { Login } from './AdminPages/Login';
+import { Dashboard } from './AdminPages/Dashboard';
+import Products from './AdminPages/Products';
+import Suppliers from './AdminPages/Suppliers';
+import Orders from './AdminPages/Orders';
+import Payments from './AdminPages/Payments';
+import Deliveries from './AdminPages/Deliveries';
+import Customer from './AdminPages/Customer';
+import AdminManagement from './AdminPages/AdminManagement';
+import ReviewManagement from './AdminPages/ReviewManagement';
+import SalesReportGenerator from './AdminPages/SalesReportGenerator';
+import SidebarLayout from './AdminPages/SidebarLayout';
 
 
 export default function App() {
